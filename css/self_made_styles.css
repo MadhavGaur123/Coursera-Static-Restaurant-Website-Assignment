@@ -1,0 +1,97 @@
+.navbar{
+  position: relative;
+  background-color: aqua;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* title left, button right */
+  flex-wrap: wrap;                /* allows next row (the dropdown) */
+  padding: .5rem 1rem;
+}
+/* #Title{
+  position: static;     
+  left: auto;
+} */
+.d-block.d-sm-none{
+  position : absolute;
+  right: 5px;
+  
+}
+.title-main{
+  size: 30px;
+  color: brown;
+  margin-top: 40x;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.col-xs-12{
+  
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  box-sizing: border-box;
+}
+
+.col-md-12{
+  
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  box-sizing: border-box;
+  
+}
+.col-sm-12{
+  
+  padding-left: 30px;
+  padding-right: 30px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  
+}
+.content{
+  align-content: center;
+  text-align: left;
+  background-color: beige;
+  border: 5px solid black; 
+  border-radius: 2px;
+  box-sizing: border-box;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.item{
+  text-align: center;
+  text-decoration: underline;
+  color: darkgoldenrod;
+}
+
+.bi.bi-list {
+  font-size: 2rem;
+  color: rgb(249, 225, 9);
+  cursor: pointer; 
+}
+.bi.bi-list:hover {
+  color: red; 
+}
+#menu-item{
+  color: black;
+  background-color: chocolate;
+}
+
+#xxx{
+  background-color: darkgoldenrod;
+}
+#menuToggle{
+  position: static;     /* was absolute via .d-block.d-sm-none rule */
+  margin-left: auto;    /* keeps it on the right */
+}
+#dropdown{
+  width: 100%;
+  /* optional spacing */
+  /* margin-top: .5rem; */
+}
+#MainMan{
+  color: brown;
+}
